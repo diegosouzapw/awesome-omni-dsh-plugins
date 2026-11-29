@@ -20,14 +20,14 @@ source:
   repository: https://github.com/reviso-si/reviso-dsh
   repositoryNodeId: R_kgDOVLb07A
   subpath: null
-  commit: aeb7180303b7f730a4405c34e75df2d700475522
+  commit: 54dbcb70951c62e51a5e978d19ddf789062efc3e
 creator:
   github: reviso-si
 package:
   ecosystem: npm
   name: dsh-reviso
-  version: "0.1.1"
-  integrity: sha512-C1H4A8PJq4GGIlKPnTWDPnAX5BCR4NJQYlM6m5jFeyyWUQ4HSrcqVTn6rM6rQshOUyjOUAAGcLZmMzUrIuDDtQ==
+  version: "0.1.2"
+  integrity: sha512-mqc06m4qh9qcXiMxesMuOikYBo1xGl3YP9XH8jjE5Z4lh0bTuzPQ9av+K52My2iBkQWrxFP7o0Giybv/KQnkdA==
 dsh:
   profiles:
     - web
@@ -37,7 +37,7 @@ license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: 2026-11-02T01:50:07Z
+  checkedAt: 2026-11-29T12:40:00Z
   repositoryIdentity: resolved
   smokeTest: null
 popularity:
