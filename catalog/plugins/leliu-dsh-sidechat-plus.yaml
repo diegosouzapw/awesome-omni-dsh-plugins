@@ -1,0 +1,46 @@
+schemaVersion: 1
+id: leliu-dsh-sidechat-plus
+name: SideChat Plus
+description:
+  en: Quote history in a draft, send messages to another conversation and follow replies or return to the source of a branch in Harness Desktop.
+  evidencePath: README.en.md
+unofficial: true
+kind: plugin
+primaryCategory: sessions-productivity
+tags:
+  - desktop
+  - sidebar
+  - sidechat
+  - git-worktree
+source:
+  repository: https://github.com/leliu/dsh-sidechat-plus
+  repositoryNodeId: R_kgDOWQ8v4g
+  subpath: null
+  commit: e048d6e756c03510e975e6178688c2708cf0bd5d
+creator:
+  github: leliu
+package:
+  ecosystem: source
+dsh:
+  profiles:
+    - desktop
+  evidencePath: cordis.patch.yml
+repositoryScope: dedicated
+license:
+  spdx: MIT
+verification:
+  status: verified
+  checkedAt: 2026-12-13T03:17:17.000Z
+  repositoryIdentity: resolved
+  smokeTest:
+    installTarget: canonical-install-descriptor
+    check:
+      name: "@deepseek-ai/dsh"
+      version: 0.3.0-rc.1
+    result: passed
+popularity:
+  starsPolicy: exact-repository
+  stars: 0
+provenance:
+  discussion: null
+  comment: null
