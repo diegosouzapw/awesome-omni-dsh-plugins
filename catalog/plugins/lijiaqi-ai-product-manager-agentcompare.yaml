@@ -1,0 +1,63 @@
+schemaVersion: 1
+id: lijiaqi-ai-product-manager-agentcompare
+name: "鲸挑细选 · AgentCompare"
+description:
+  en: "Compare 2–6 answers, files or live pages in the main DSH Desktop or Web conversation. Pick styles, compare blind or openly, and review what you adopt. The 11-language interface keeps the chosen result and reasons in context."
+  evidencePath: README.en.md
+unofficial: true
+kind: plugin
+primaryCategory: coding-developer-tools
+tags:
+  - web-ui
+  - code-comparison
+  - live-preview
+  - git-worktree
+source:
+  repository: https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare
+  repositoryNodeId: R_kgDOVfhc6g
+  subpath: null
+  commit: b84e6ee3532889bc69d7c76cb0ecc4e52bb61393
+creator:
+  github: lijiaqi-AI-Product-Manager
+package:
+  ecosystem: npm
+  name: dsh-agent-compare
+  version: 4.0.0
+  integrity: sha512-33PBHjGZyhHs+c2YS29+AIieRTKbmu7Etx81ChZcpT+CfpGv85/CywNSNm1Nju55ecR+f3P3jfzHKXfkJe063Q==
+dsh:
+  profiles:
+    - web
+  evidencePath: package.json
+repositoryScope: dedicated
+popularity:
+  starsPolicy: exact-repository
+  stars: 580
+license:
+  spdx: MIT
+verification:
+  status: eligible
+  checkedAt: "2026-12-15T07:35:26Z"
+  repositoryIdentity: resolved
+  smokeTest: null
+media:
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/02-live-comparison.png
+    alt: "Try two live web pages side by side before a blind pick"
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/03-answers.png
+    alt: "Read and compare written answers"
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/04-comparison-settings.png
+    alt: "Set versions, styles and context in the conversation"
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/05-failure.png
+    alt: "Identify the failed step and review recovery options"
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/06-english-results.png
+    alt: "Compare results in the English interface"
+  - kind: screenshot
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/07-history.png
+    alt: "Browse previous comparisons and outcomes"
+provenance:
+  discussion: null
+  comment: null
