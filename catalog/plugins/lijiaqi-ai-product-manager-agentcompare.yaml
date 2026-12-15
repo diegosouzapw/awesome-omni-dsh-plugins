@@ -2,7 +2,7 @@ schemaVersion: 1
 id: lijiaqi-ai-product-manager-agentcompare
 name: "鲸挑细选 · AgentCompare"
 description:
-  en: "Compare 2–4 answers, files or live pages in the main DSH Desktop or Web conversation. Pick styles, compare blind or openly, and review what you adopt. The Chinese/English interface keeps the chosen result and reasons in context."
+  en: "Compare 2–6 answers, files or live pages in the main DSH Desktop or Web conversation. Pick styles, compare blind or openly, and review what you adopt. The 11-language interface keeps the chosen result and reasons in context."
   evidencePath: README.en.md
 unofficial: true
 kind: plugin
@@ -16,14 +16,14 @@ source:
   repository: https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare
   repositoryNodeId: R_kgDOVfhc6g
   subpath: null
-  commit: a02ebbb43123d47e875943b7ec1e1471c41db583
+  commit: b84e6ee3532889bc69d7c76cb0ecc4e52bb61393
 creator:
   github: lijiaqi-AI-Product-Manager
 package:
   ecosystem: npm
   name: dsh-agent-compare
-  version: 3.7.1
-  integrity: sha512-d0D4WepsuKQOJv6KBMpRilZCKdC8yS2HZF8KURTf9lOx7Gy+zdxB7F2MY10MSyHSAMdGc7jAbOUBUqQuBaK4yw==
+  version: 4.0.0
+  integrity: sha512-33PBHjGZyhHs+c2YS29+AIieRTKbmu7Etx81ChZcpT+CfpGv85/CywNSNm1Nju55ecR+f3P3jfzHKXfkJe063Q==
 dsh:
   profiles:
     - web
@@ -31,33 +31,33 @@ dsh:
 repositoryScope: dedicated
 popularity:
   starsPolicy: exact-repository
-  stars: 581
+  stars: 580
 license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: "2026-12-15T06:25:00Z"
+  checkedAt: "2026-12-15T07:35:26Z"
   repositoryIdentity: resolved
   smokeTest: null
 media:
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/02-live-comparison.png
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/02-live-comparison.png
     alt: "Try two live web pages side by side before a blind pick"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/03-main-conversation.png
-    alt: "Reopen a comparison in the original DSH conversation"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/03-answers.png
+    alt: "Read and compare written answers"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/04-comparison-settings.png
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/04-comparison-settings.png
     alt: "Set versions, styles and context in the conversation"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/05-adoption-review.png
-    alt: "Review file changes before adoption"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/05-failure.png
+    alt: "Identify the failed step and review recovery options"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/06-english-results.png
-    alt: "Focus on one result in the English interface"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/06-english-results.png
+    alt: "Compare results in the English interface"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/07-history.png
-    alt: "Find the undo outcome in history after a restart"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/b84e6ee3532889bc69d7c76cb0ecc4e52bb61393/assets/readme/gallery-4.0.0/07-history.png
+    alt: "Browse previous comparisons and outcomes"
 provenance:
   discussion: null
   comment: null
