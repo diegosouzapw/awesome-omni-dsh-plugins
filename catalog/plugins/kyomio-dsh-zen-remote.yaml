@@ -2,7 +2,7 @@ schemaVersion: 1
 id: kyomio-dsh-zen-remote
 name: dsh-zen-remote
 description:
-  en: sh dsh plugin add dsh-zen-remote
+  en: Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness, with mobile PWA control, lock-screen push notifications, and standalone host/client pairing, without public IPs on your machines.
   evidencePath: README.md
 unofficial: true
 kind: plugin
@@ -28,14 +28,14 @@ source:
   repository: https://github.com/KyoMio/dsh-zen-remote
   repositoryNodeId: R_kgDOT7eP2g
   subpath: null
-  commit: 398d14603a6d582739dac2f3521fbdf011e1acb8
+  commit: dcdba3de145d019afab9f38fafd0ea9fac6ac17c
 creator:
   github: KyoMio
 package:
   ecosystem: npm
   name: dsh-zen-remote
-  version: 1.1.9
-  integrity: sha512-WT0wXH8nIPd5wpW0IVIR+F2pI2ONTWJXt4kpy5Av81kiy64bQrOlEqCnsvR6l1lK7HuPxe0PqDEXmCUcDiAyRg==
+  version: 3.1.1
+  integrity: sha512-gfMM4q5YniFg3tQWidGSsKKih6thKPzkmRd880TQ9dniTiGN1bvYuDAbcmSV9IGgbmWG+MHjxxkZg7vFxROsBw==
 dsh:
   profiles:
     - web
@@ -45,12 +45,12 @@ license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: 2026-08-29T06:27:40.846Z
+  checkedAt: 2026-12-15T08:00:00.000Z
   repositoryIdentity: resolved
   smokeTest: null
 popularity:
   starsPolicy: exact-repository
-  stars: 8
+  stars: 43
 provenance:
   discussion: null
   comment: null
