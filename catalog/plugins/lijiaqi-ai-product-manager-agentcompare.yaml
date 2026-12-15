@@ -16,14 +16,14 @@ source:
   repository: https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare
   repositoryNodeId: R_kgDOVfhc6g
   subpath: null
-  commit: ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5
+  commit: a02ebbb43123d47e875943b7ec1e1471c41db583
 creator:
   github: lijiaqi-AI-Product-Manager
 package:
   ecosystem: npm
   name: dsh-agent-compare
-  version: 3.3.1
-  integrity: sha512-GIZyQ7js3ARgFxHHr7dW9KGLm1V9U8yWbVSNNWgp7bcES5ykwIHd24AZc1ip87BK3Y6UWUoCZz9AiplJMa9kkg==
+  version: 3.7.1
+  integrity: sha512-d0D4WepsuKQOJv6KBMpRilZCKdC8yS2HZF8KURTf9lOx7Gy+zdxB7F2MY10MSyHSAMdGc7jAbOUBUqQuBaK4yw==
 dsh:
   profiles:
     - web
@@ -31,33 +31,33 @@ dsh:
 repositoryScope: dedicated
 popularity:
   starsPolicy: exact-repository
-  stars: 500
+  stars: 581
 license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: "2026-11-26T05:14:56.266Z"
+  checkedAt: "2026-12-15T06:25:00Z"
   repositoryIdentity: resolved
   smokeTest: null
 media:
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/02-live-comparison.png
-    alt: "Four live pages with steps and replies"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/02-live-comparison.png
+    alt: "Try two live web pages side by side before a blind pick"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/03-main-conversation.png
-    alt: "A greeting answered four ways, with steps"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/03-main-conversation.png
+    alt: "Reopen a comparison in the original DSH conversation"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/04-comparison-settings.png
-    alt: "Versions, styles and context"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/04-comparison-settings.png
+    alt: "Set versions, styles and context in the conversation"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/05-saved-result.png
-    alt: "Reply beside the page, saved with reasons"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/05-adoption-review.png
+    alt: "Review file changes before adoption"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/06-english-answers.png
-    alt: "Compare English answers"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/06-english-results.png
+    alt: "Focus on one result in the English interface"
   - kind: screenshot
-    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/ac58c379192414b1f0ffc37e27e0f6c44aa0e5b5/assets/readme/gallery-2.0/07-history.png
-    alt: "Find history, picks and reasons"
+    url: https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/a02ebbb43123d47e875943b7ec1e1471c41db583/assets/readme/gallery-3.5.1/07-history.png
+    alt: "Find the undo outcome in history after a restart"
 provenance:
   discussion: null
   comment: null
