@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: bullmodel-dsh-plugin-bullmodel
+name: dsh-bullmodel
+description:
+  en: Multi-model OpenAI- and Anthropic-compatible LLM provider and live pricing tools for DeepSeek Harness across 226+ curated models via one BullModel API key.
+  evidencePath: README.md
+unofficial: true
+kind: plugin
+primaryCategory: models-providers-routing
+tags:
+  - provider
+  - llm
+  - deepseek
+  - pricing
+source:
+  repository: https://github.com/BullModel/dsh-plugin-bullmodel
+  repositoryNodeId: R_kgDOWa1Vhw
+  subpath: null
+  commit: c6e0707b335096ccbf4a3eff5460c3660aeee6df
+creator:
+  github: BullModel
+package:
+  ecosystem: source
+dsh:
+  profiles:
+    - web
+  evidencePath: cordis.patch.yml
+repositoryScope: dedicated
+license:
+  spdx: MIT
+verification:
+  status: eligible
+  checkedAt: 2026-12-20T16:00:00.000Z
+  repositoryIdentity: resolved
+  smokeTest: null
+popularity:
+  starsPolicy: exact-repository
+  stars: 0
+provenance:
+  discussion: null
+  comment: null
