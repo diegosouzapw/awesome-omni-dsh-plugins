@@ -1,0 +1,41 @@
+schemaVersion: 1
+id: samuelchung2010-dsh-better-github
+name: dsh-better-github
+description:
+  en: "Import GitHub issues as editable DSH chat context and review pull requests using the local GitHub CLI account."
+  evidencePath: README.md
+unofficial: true
+kind: plugin
+primaryCategory: coding-developer-tools
+tags:
+  - dsh
+  - github
+  - pull-requests
+  - issues
+source:
+  repository: https://github.com/SamuelChung2010/dsh-better-github
+  repositoryNodeId: R_kgDOWcrXYA
+  subpath: null
+  commit: e8badcb6dc489bdaa8d6fae59c9f46bac92c081b
+creator:
+  github: SamuelChung2010
+package:
+  ecosystem: source
+dsh:
+  profiles:
+    - web
+  evidencePath: cordis.patch.yml
+repositoryScope: dedicated
+license:
+  spdx: MIT
+verification:
+  status: eligible
+  checkedAt: '2026-12-22T08:44:12.000Z'
+  repositoryIdentity: resolved
+  smokeTest: null
+popularity:
+  starsPolicy: exact-repository
+  stars: 1
+provenance:
+  discussion: null
+  comment: null
