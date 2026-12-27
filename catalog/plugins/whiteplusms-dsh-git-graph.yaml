@@ -2,22 +2,22 @@ schemaVersion: 1
 id: whiteplusms-dsh-git-graph
 name: dsh-git-graph
 description:
-  en: Standalone Git Graph conversation view for DeepSeek Harness
+  en: Review diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar.
   evidencePath: README.md
 unofficial: true
 kind: plugin
 primaryCategory: coding-developer-tools
 tags:
-  - standalone
+  - git
   - graph
-  - conversation
-  - view
+  - multi-repository
+  - code-review
   - dsh
 source:
   repository: https://github.com/WhitePlusMS/dsh-git-graph
   repositoryNodeId: R_kgDOT5AtZw
   subpath: null
-  commit: 79af087915588bd91c699b221d81e624fe8ab453
+  commit: da8fdc932585d2acf4026da9d8667f5f61bb9b85
 creator:
   github: WhitePlusMS
 package:
@@ -31,19 +31,19 @@ license:
   spdx: MIT
 verification:
   status: eligible
-  checkedAt: 2026-08-31T15:52:59.726Z
+  checkedAt: 2026-12-27T05:07:22Z
   repositoryIdentity: resolved
   smokeTest: null
 popularity:
   starsPolicy: exact-repository
-  stars: 3
+  stars: 11
 provenance:
   discussion: null
   comment: null
 media:
   - kind: screenshot
-    url: https://raw.githubusercontent.com/WhitePlusMS/dsh-git-graph/79af087915588bd91c699b221d81e624fe8ab453/docs/image1.png
-    alt: Git Graph view in the DeepSeek Harness web interface
+    url: https://raw.githubusercontent.com/WhitePlusMS/dsh-git-graph/da8fdc932585d2acf4026da9d8667f5f61bb9b85/docs/screenshots/1.0.0/en/repositories.png
+    alt: Git Graph repository picker
   - kind: screenshot
-    url: https://raw.githubusercontent.com/WhitePlusMS/dsh-git-graph/79af087915588bd91c699b221d81e624fe8ab453/docs/image2.png
-    alt: Uncommitted changes list and per-file diff preview
+    url: https://raw.githubusercontent.com/WhitePlusMS/dsh-git-graph/da8fdc932585d2acf4026da9d8667f5f61bb9b85/docs/screenshots/1.0.0/en/merge-direction.png
+    alt: Git Graph merge direction
